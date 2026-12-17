@@ -64,6 +64,13 @@ The chamber with the periodic side boundaries replaced by Dirichlet
 (fixed-temperature) walls — every boundary prescribed. Velocity, temperature,
 and velocity vector fields, serial vs. parallel, in both 2D and 3D.
 
+### [Chamber Case 3 at Ra = 1e7](/portfolio/cloud-chamber/bnl-case3-ra1e7/)
+
+BNL convection cloud chamber Case 3 with the viscosity and the thermal
+diffusivity both raised 21.7 times, which brings the Rayleigh number down from
+the chamber's 4.7e9 to 1e7. Velocity, temperature and isosurface animations on
+a 256³ grid, with the Nusselt number of each wall and the heat balance.
+
 ---
 
 *More iFluid cases (Rayleigh–Taylor instability, flow past a sphere, vortex

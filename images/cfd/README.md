@@ -11,6 +11,7 @@ page and embeds no media — each group below lives on exactly one child page.
 | `/portfolio/cloud-chamber/taylor-green/`| `_pages/portfolio-cloud-chamber-taylor-green.md` |
 | `/portfolio/cloud-chamber/rayleigh-benard/` | `_pages/portfolio-cloud-chamber-rayleigh-benard.md` |
 | `/portfolio/cloud-chamber/chamber/` | `_pages/portfolio-cloud-chamber-chamber.md` |
+| `/portfolio/cloud-chamber/bnl-case3-ra1e7/` | `_pages/portfolio-cloud-chamber-bnl-case3-ra1e7.md` |
 
 ## Taylor–Green Vortex (3D) — serial vs. parallel
 
@@ -101,6 +102,26 @@ Scaling-study figures on the same page: `chamber3d_scaling_strong.png`,
 `chamber3d_scaling_weak.png`, `chamber3d_scaling_per_routine.png` (Perlmutter,
 64 ranks/node). The full per-routine timing table lives at
 `files/chamber3d-scaling-table.csv`.
+
+## BNL convection cloud chamber Case 3 at Ra = 1e7 (256³)
+
+Page: `/portfolio/cloud-chamber/bnl-case3-ra1e7/`. Case 3 with the viscosity
+and the thermal diffusivity both raised 21.7 times. One run on hpc1; the
+videos are 301 frames at 15 fps, 1200 x 1200. The numbers on the page are
+copied from the run's `summary.md`.
+
+| File | Kind | Shows |
+|---|---|---|
+| `bnl3_ra1e7_velocity_arrows.mp4`         | video | velocity arrows, whole box |
+| `bnl3_ra1e7_temperature_xslice.mp4`      | video | temperature (X-slice) |
+| `bnl3_ra1e7_temperature_yslice.mp4`      | video | temperature (Y-slice) |
+| `bnl3_ra1e7_temperature_zslice.mp4`      | video | temperature (Z-slice) |
+| `bnl3_ra1e7_temperature_isosurfaces.mp4` | video | temperature isosurfaces, 282 K and 286 K |
+| `bnl3_ra1e7_setup.png`             | figure | the six wall temperatures, cube in two 3-D views |
+| `bnl3_ra1e7_nusselt_walls.png`     | figure | wall Nusselt numbers over time |
+| `bnl3_ra1e7_edges_and_strip.png`   | figure | Nusselt number near the edges and against strip width |
+| `bnl3_ra1e7_heat_balance.png`      | figure | heat flow per wall and their sum |
+| `bnl3_ra1e7_temperature_drift.png` | figure | mean air temperature over time |
 
 To add or swap an animation, drop the file here and reference it from a
 `<video><source src="/images/cfd/NAME.mp4" type="video/mp4"></video>` block (or
